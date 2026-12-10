@@ -45,8 +45,7 @@ $vista = filtroVistas($seccion, $secciones, '404');
     <main id="main-admin" class="d-flex flex-column">
         <?php require_once("views/" . $vista . ".php"); ?>
     </main>
-
-    <?php require_once("includes/footer.php"); ?>
+    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

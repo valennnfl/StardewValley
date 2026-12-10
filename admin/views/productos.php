@@ -11,7 +11,7 @@ $lista = Producto::listar();
             <th>Nombre</th>
             <th>Precio</th>
             <th>Ingreso</th>
-            <th>Foto</th>
+            <th>Imagen</th>
             <th>Etiquetas</th>
             <th>Opciones</th>
         </tr>

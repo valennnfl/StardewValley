@@ -41,12 +41,12 @@ if (isset($_GET['id']) && is_numeric($_GET['id'])) {
             <input type="date" class="form-control" id="fecha_ingreso" name="fecha_ingreso" value="<?= $producto->getFechaIngreso(); ?>" required>
         </div>
         <div class="mb-3">
-            <p class="form-label">Foto actual</p>
-            <img src="../<?= $producto->getImg(); ?>" alt="Foto actual de <?= $producto->getNombre(); ?>" width="100">
+            <p class="form-label">Imagen actual</p>
+            <img src="../<?= $producto->getImg(); ?>" alt="Imagen actual de <?= $producto->getNombre(); ?>" width="100">
         </div>
         <div class="mb-3">
-            <label for="foto" class="form-label">Cambiar foto (opcional)</label>
-            <input class="form-control" type="file" id="foto" name="foto">
+            <label for="imagen" class="form-label">Cambiar imagen (opcional)</label>
+            <input class="form-control" type="file" id="imagen" name="imagen">
         </div>
         <div class="mb-3">
             <label for="id_categoria" class="form-label">Categoría</label>

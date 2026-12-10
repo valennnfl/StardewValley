@@ -1,5 +1,5 @@
 <header>
-    <nav id="nav-admin" class="navbar navbar-expand-sm bg-body-tertiary">
+    <nav id="nav-admin" class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
             <h1>Administración</h1>
 

@@ -5,7 +5,7 @@ require_once("../../clases/etiqueta.php");
 require_once("../../clases/imagen.php");
 
 $postData = $_POST;
-$datosArchivo = $_FILES['foto'];
+$datosArchivo = $_FILES['imagen'];
 
 try {
     $producto = Producto::buscarPorId((int) $postData['id_producto']);

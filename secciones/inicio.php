@@ -14,7 +14,7 @@ foreach ($ids as $idDestacado) {
 <section id="destacados" class="container pb-5">
   <div class="d-flex gap-2 align-items-center">
     <img src="./img/primavera.png" alt="Primavera">
-    <h2>Productos actualizados para esta primavera</h2>
+    <h2>Productos actualizados para <em>esta primavera</em></h2>
   </div>
     <div class="row">
         <?php foreach ($destacados as $producto){

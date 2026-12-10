@@ -22,8 +22,8 @@ $etiquetas = Etiqueta::listar();
         <input type="date" class="form-control" id="fecha_ingreso" name="fecha_ingreso" required>
     </div>
     <div class="mb-3">
-        <label for="foto" class="form-label">Foto</label>
-        <input class="form-control" type="file" id="foto" name="foto" required>
+        <label for="imagen" class="form-label">imagen</label>
+        <input class="form-control" type="file" id="imagen" name="imagen" required>
     </div>
     <div class="mb-3">
         <label for="id_categoria" class="form-label">Categoría</label>

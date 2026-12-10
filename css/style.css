@@ -34,8 +34,11 @@ body main{
 h1, h2 {
     margin: 2rem 0;
 }
-body h1, body h2, body h3, body h4, body p, body a, body li, body li strong, .navbar a, .card p, body p span, body p strong, body p em, body main .form-label, body main a.btn, body main button, legend, label, input, option{
+body h1, body h2, body h3, body h4, body p, body a, body li, body li strong, .navbar a, .card p, body p span, body strong, body b, body em, body main .form-label, body main a.btn, body main button, legend, label, input, option, th, td, span, textarea, select{
     font-family: "Pixelify Sans", sans-serif!important;
+}
+body .badge{
+  --bs-badge-font-weight: 100!important;
 }
 
 header .navbar{
@@ -85,8 +88,11 @@ header .navbar a img{
 }
 .card-img, .card-img-bottom, .card-img-top{
     aspect-ratio: 1/1;
-    padding: 50px!important;
+    padding: 40px!important;
     margin: 0 auto;
+}
+.card-title, .card-text{
+  margin-bottom: 0.2em;
 }
 body main .btn{
     background-color: rgb(96, 163, 34);

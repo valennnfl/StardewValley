@@ -37,6 +37,7 @@
                         <li class="nav-item"><a class="nav-link" href="index.php?seccion=productos">Productos</a></li>
                         <li class="nav-item"><a class="nav-link" href="index.php?seccion=contacto">Contacto</a></li>
                         <li class="nav-item"><a class="nav-link" href="index.php?seccion=alumna">Alumna</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.php?seccion=login">Iniciar Sesión</a></li>
                     </ul>
                 </div>
             </div>
