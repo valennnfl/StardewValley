@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(238, 148, 19) rgb(103, 40, 32);
+}
+::selection {
+  background-color: rgba(103, 40, 32, 0.51);
+  color: #fff;
+}
+body{
+    padding-top: 8vh;
+    background-image: url(../img/bg.webp);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    color: rgb(88, 17, 5);
+}
+body main{
+    background: rgb(252, 197, 114);
+    background: linear-gradient(180deg, rgba(252, 197, 114, 1) 0%, rgba(240, 172, 100, 1) 100%);
+    width: 80%;
+    margin: 20px auto;
+    border: 4px solid rgb(238, 148, 19);
+    box-shadow: 
+    inset 0 0 0 2px rgb(103, 40, 32),
+    0 0 0 2px rgb(103, 40, 32);
+    padding: 0 2%;
+    min-height: 80vh;
+}
+h1, h2 {
+    margin: 2rem 0;
+}
+body h1, body h2, body h3, body h4, body p, body a, body li, body li strong, .navbar a, .card p, body p span, body p strong, body p em, body main .form-label, body main a.btn, body main button, legend, label, input, option{
+    font-family: "Pixelify Sans", sans-serif!important;
+}
+
+header .navbar{
+    z-index: 10000;
+    height: 7vh;
+    position: fixed;
+    top: 0.5em;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 80%;
+    justify-self: center;
+    --bs-navbar-color: white;
+    --bs-navbar-brand-hover-color: white;
+    --bs-navbar-brand-color: white;
+    padding: 0em 10em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.bg-light, footer{
+    background-color: rgb(108, 71, 19) !important;
+    border: 0.2em solid rgb(66, 44, 13);
+}
+header .navbar a:hover{
+    color: rgb(238, 148, 19);
+}
+header .navbar a img{
+    width: 30px;
+}
+.nav-link:focus, .nav-link:hover{
+  color: rgb(238, 148, 19);
+}
+
+.container{
+    padding: 20px 50px;
+}
+.card{
+    background-color: rgb(252, 197, 114);
+    border: 4px solid rgb(238, 148, 19);
+    box-shadow: 
+    inset 0 0 0 2px rgb(103, 40, 32),
+    0 0 0 2px rgb(103, 40, 32);
+    color: rgb(88, 17, 5);
+    transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+.card-img, .card-img-bottom, .card-img-top{
+    aspect-ratio: 1/1;
+    padding: 50px!important;
+    margin: 0 auto;
+}
+body main .btn{
+    background-color: rgb(96, 163, 34);
+    border-color: rgb(96, 163, 34);
+    color: white;
+}
+body main .btn:hover{
+    background-color: rgb(40, 83, 0);
+    border-color: rgb(40, 83, 0);
+    color: white;
+}
+.btn-check:checked+.btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check)+.btn:active{
+    background-color: rgb(96, 163, 34);
+    border-color: rgb(96, 163, 34);
+    color: rgb(40, 83, 0);
+}
+
+body main .btn-detalle{
+    background-color: rgb(238, 148, 19);
+    border-color: rgb(238, 148, 19);
+    color: rgb(103, 40, 32);
+}
+body main .btn-detalle:hover{
+    background-color: rgb(103, 40, 32);
+    border-color: rgb(103, 40, 32);
+    color: white;
+}
+.btn-check:checked+.btn-detalle, .btn.active, .btn.show, .btn-detalle:first-child:active, :not(.btn-check)+.btn-detalle:active{
+    background-color: rgb(238, 148, 19);
+    border-color: rgb(238, 148, 19);
+    color: white;
+}
+
+body main .img-fluid{
+    height: 244px;
+}
+
+#intro{
+    text-align: center;
+}
+h1 span{
+    display: inline-block; 
+    vertical-align: middle;
+    width: 500px;  
+    height: 250px;
+    background-image: url('../img/stardew_valley.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    text-indent: 101%;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+#destacados > a:last-child, #contacto form button{
+    display: block;
+    width: fit-content;
+    margin: 1.5rem auto 0;
+    width: 200px;
+}
+#destacados>div:first-child>img{
+  width: 4em;
+  height: 2em;
+}
+
+#alumna img{
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+#alumna .col-md-8 img{
+    width: 300px;
+    max-width: 100%;
+}
+#alumna>div>img{
+    width: 64px;
+}
+
+#contacto input, #contacto textarea{
+    background-color: rgb(252, 197, 114);
+    border-color: rgb(88, 17, 5);
+}
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 3em;
+}
+#gracias img{
+    width: 300px;
+}
+
+footer{
+    min-height: 100px;
+    color: white;
+    padding: 30px 100px;
+}
+
+
+
+
+/* administración */
+#nav-admin{
+    background-color: rgb(252, 197, 114)!important;
+    border: 4px solid rgb(238, 148, 19);
+    box-shadow: 
+    inset 0 0 0 2px rgb(103, 40, 32),
+    0 0 0 2px rgb(103, 40, 32);
+    color: rgb(88, 17, 5);
+
+    z-index: 10000;
+    height: 7vh;
+    position: fixed;
+    top: 0.5em;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 80%;
+    justify-self: center;
+    --bs-navbar-color: rgb(103, 40, 32);
+    --bs-navbar-brand-hover-color: rgb(103, 40, 32);
+    --bs-navbar-brand-color: rgb(103, 40, 32);
+    padding: 0em 10em;
+}
+#nav-admin h1{
+    color: #a52834;
+    font-size: 1.6em;
+    text-align: left;
+    margin: 0;
+}
+
+#main-admin{
+  padding-bottom: 3em;
+}
+#main-admin>a{
+  width: 200px;
+}
+
+.table{
+  --bs-table-bg: rgb(252, 197, 114);
+  --bs-table-accent-bg: rgba(240, 172, 100, 1);
+  border-color: rgb(238, 148, 19);
+}
+.table th, .table td{
+  color: rgb(88, 17, 5);
+}
+body #main-admin .btn-danger{
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+}
+body #main-admin .btn-danger:hover{
+    background-color: #a52834;
+    border-color: #a52834;
+}
+.btn-check:checked+.btn-danger, .btn.active, .btn.show, .btn-danger:first-child:active, :not(.btn-check)+.btn-danger:active{
+    background-color: #a52834;
+    border-color: #a52834;
+    color: #000;
+}
+body #main-admin .btn-warning{
+    background-color: #ff8a1d;
+    border-color: #ff8a1d;
+    color: #fff;
+}
+body #main-admin .btn-warning:hover{
+    background-color: #c86100;
+    border-color: #c86100;
+}
+.btn-check:checked+.btn-warning, .btn.active, .btn.show, .btn-warning:first-child:active, :not(.btn-check)+.btn-warning:active{
+    background-color: #c86100;
+    border-color: #c86100;
+    color: #000;
+}
+
+#main-admin textarea, #main-admin input, #main-admin select{
+  background-color: rgb(252, 197, 114);
+  border: 1px solid rgb(88, 17, 5);
+}
+#main-admin input[type="submit"]{
+    background-color: rgb(96, 163, 34);
+    border-color: rgb(96, 163, 34);
+    color: white;
+}
+#main-admin input[type="submit"]:hover{
+    background-color: rgb(40, 83, 0);
+    border-color: rgb(40, 83, 0);
+    color: white;
+}
+
+
+
+
+
+@media (max-width: 991px) {
+    body main{
+        width: 100%;
+    }
+    header .navbar, #nav-admin{
+        z-index: 10000;
+        position: fixed;
+        top: 0.5em;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        width: 80%;
+        min-height: 7vh;
+        padding: 0 2rem;
+        --bs-navbar-color: white;
+        --bs-navbar-brand-hover-color: white;
+        --bs-navbar-brand-color: white;
+        padding: 0;
+    }
+    body{
+        padding-top: 90px;
+    }
+    body main{
+        width: 95%;
+        padding: 0 1%;
+        margin-top: 0;
+    }
+    header .navbar{
+        width: 95%;
+        padding: 0.5rem 1rem;
+    }
+    #navbarNavDropdown{
+      background-color: rgb(108, 71, 19) !important;
+      border: 0.2em solid rgb(66, 44, 13);
+    }
+    #navbarNavDropdown ul{
+        padding: 10px 20px;
+        text-align: right;
+    }
+    .navbar-toggler-icon{
+        filter: invert(1);
+    }
+    .navbar-toggler{
+        border: none;
+    }
+    body p, body a, body li, body li strong, .navbar a, .card p, body p span, body p strong, body p em, body main .form-label, body main a.btn, body main button{
+        font-size: 12px;
+    }   
+    .container{
+        padding: 15px;
+    }
+    .card-img, .card-img-bottom, .card-img-top{
+        padding: 20px !important;
+    }
+    .card .card-img-top {
+        width: 50%;
+        height: auto;
+        padding: 10px !important;
+        align-self: center;
+    }
+    .card .card-body {
+        width: 50%;
+        padding: 10px;
+    }
+    .card .card-title {
+        font-size: 1rem;
+    }
+    footer{
+        padding: 20px;
+    }
+    #intro h1{
+        margin: 0;
+    }
+    h1 span{
+        width: 100%;
+        max-width: 300px;
+        height: 150px;
+    }
+    #gracias img{
+        width: 200px;
+        margin-top: 1em;
+    }
+}
