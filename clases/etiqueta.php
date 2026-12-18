@@ -35,8 +35,6 @@ class Etiqueta
         return $PDOStatement->fetchAll();
     }
 
-
-
     public static function guardarEnProducto(int $idProducto, array $idsEtiquetas): void
     {
         $conexion = (new Conexion())->getConexion();
@@ -54,9 +52,6 @@ class Etiqueta
         }
     }
 
-
-
-    // select de una etiqueta por id
     public static function buscarPorId(int $id): ?Etiqueta
     {
         $conexion = (new Conexion())->getConexion();
@@ -73,7 +68,6 @@ class Etiqueta
         return null;
     }
 
-    // insert de una etiqueta
     public static function insert(string $nombre): int
     {
         $conexion = (new Conexion())->getConexion();
@@ -82,7 +76,6 @@ class Etiqueta
         return (int) $conexion->lastInsertId();
     }
 
-    // update de la etiqueta que llama al metodo
     public function edit(string $nombre): void
     {
         $conexion = (new Conexion())->getConexion();
@@ -90,7 +83,6 @@ class Etiqueta
         $PDOStatement->execute([':nombre' => $nombre, ':id' => $this->id]);
     }
 
-    // delete de la etiqueta
     public function delete(): void
     {
         $conexion = (new Conexion())->getConexion();

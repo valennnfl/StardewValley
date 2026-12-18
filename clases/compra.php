@@ -36,7 +36,7 @@ class Compra
         return $PDOStatement->fetchAll();
     }
 
-    // select de todas las compras de todos los usuarios para el admin
+    // todas las compras de todos los usuarios para el admin
     public static function listar(): array
     {
         $conexion = (new Conexion())->getConexion();

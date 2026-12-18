@@ -15,7 +15,6 @@ class Usuario
     public function getPassword() { return $this->password; }
     public function getRol() { return $this->rol; }
 
-    // select de todos los usuarios
     public static function listar(): array
     {
         $conexion = (new Conexion())->getConexion();
@@ -28,7 +27,6 @@ class Usuario
         return $PDOStatement->fetchAll();
     }
 
-    // select de un usuario por id
     public static function buscarPorId(int $id): ?Usuario
     {
         $conexion = (new Conexion())->getConexion();
@@ -45,7 +43,6 @@ class Usuario
         return null;
     }
 
-    // select de un usuario por nombre de usuario (lo usa el login)
     public static function buscarPorUsername(string $username): ?Usuario
     {
         $conexion = (new Conexion())->getConexion();
@@ -62,7 +59,6 @@ class Usuario
         return null;
     }
 
-    // select de un usuario por email (para evitar emails repetidos)
     public static function buscarPorEmail(string $email): ?Usuario
     {
         $conexion = (new Conexion())->getConexion();
@@ -79,7 +75,6 @@ class Usuario
         return null;
     }
 
-    // insert de un usuario, devuelve el id nuevo. La contraseña tiene que llegar YA hasheada
     public static function insert(string $nombre_usuario, string $nombre_completo, string $email, string $passwordHash, string $rol): int
     {
         $conexion = (new Conexion())->getConexion();
@@ -98,7 +93,6 @@ class Usuario
         return (int) $conexion->lastInsertId();
     }
 
-    // update del usuario que llama al metodo
     public function edit(string $nombre_completo, string $email, string $rol): void
     {
         $conexion = (new Conexion())->getConexion();
@@ -126,7 +120,6 @@ class Usuario
         ]);
     }
 
-    // delete del usuario que llama al metodo
     public function delete(): void
     {
         $conexion = (new Conexion())->getConexion();

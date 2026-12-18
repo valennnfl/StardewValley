@@ -1,7 +1,7 @@
 <?php
 require_once("../includes/init.php");
 
-// Todo el panel es solo para admin / superadmin (se verifica antes de imprimir HTML)
+// todo el panel solo para admin y superadmin
 Autenticacion::verify(true, '../');
 
 $secciones = ['inicio', 'productos', 'crear_producto', 'editar_producto', 'borrar_producto',

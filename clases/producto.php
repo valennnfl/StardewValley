@@ -19,7 +19,6 @@ class Producto
     public function getIdCategoria() { return $this->id_categoria; }
     public function getCategoria() { return $this->categoria; }
 
-    // select de todos los productos
     public static function listar(): array
     {
         $conexion = (new Conexion())->getConexion();
@@ -35,7 +34,6 @@ class Producto
         return $PDOStatement->fetchAll();
     }
 
-    // select filtrando por categoría
     public static function listarPorCategoria(string $categoria): array
     {
         $conexion = (new Conexion())->getConexion();
@@ -52,7 +50,6 @@ class Producto
         return $PDOStatement->fetchAll();
     }
 
-    // select filtrando por etiqueta
     public static function listarPorEtiqueta(int $idEtiqueta): array
     {
         $conexion = (new Conexion())->getConexion();
@@ -70,7 +67,6 @@ class Producto
         return $PDOStatement->fetchAll();
     }
 
-    // select de un solo producto por id
     public static function buscarPorId(int $id): ?Producto
     {
         $conexion = (new Conexion())->getConexion();
@@ -90,9 +86,6 @@ class Producto
         return null;
     }
 
-
-
-    // insert de un producto, devuelve el id nuevo
     public static function insert(string $nombre, int $precio, string $img, string $fecha_ingreso, string $descripcion, int $id_categoria): int
     {
         $conexion = (new Conexion())->getConexion();
@@ -112,7 +105,6 @@ class Producto
         return (int) $conexion->lastInsertId();
     }
 
-    // update del producto que llama al metodo
     public function edit(string $nombre, int $precio, string $img, string $fecha_ingreso, string $descripcion, int $id_categoria): void
     {
         $conexion = (new Conexion())->getConexion();
@@ -134,7 +126,6 @@ class Producto
         ]);
     }
 
-    // delete del producto que llama al metodo
     public function delete(): void
     {
         $conexion = (new Conexion())->getConexion();

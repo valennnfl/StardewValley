@@ -62,7 +62,6 @@ if ($error != '') {
 }
 
 try {
-    // Los registros desde el sitio siempre son clientes (rol "usuario")
     Usuario::insert($nombreUsuario, $nombreCompleto, $email, password_hash($password, PASSWORD_DEFAULT), 'usuario');
     Alerta::add_alerta('success', 'Tu cuenta fue creada. Ya podés iniciar sesión.');
     header('Location: ../index.php?seccion=login');
