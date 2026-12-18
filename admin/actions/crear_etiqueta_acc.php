@@ -1,4 +1,6 @@
 <?php
+require_once("../../includes/init.php");
+Autenticacion::verify(true, '../../');
 require_once("../../clases/conexion.php");
 require_once("../../clases/etiqueta.php");
 

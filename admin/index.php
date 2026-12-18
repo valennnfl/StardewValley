@@ -1,13 +1,13 @@
 <?php
-require_once("../clases/conexion.php");
-require_once("../clases/producto.php");
-require_once("../clases/categoria.php");
-require_once("../clases/etiqueta.php");
-require_once("../includes/funciones.php");
+require_once("../includes/init.php");
+
+// Todo el panel es solo para admin / superadmin (se verifica antes de imprimir HTML)
+Autenticacion::verify(true, '../');
 
 $secciones = ['inicio', 'productos', 'crear_producto', 'editar_producto', 'borrar_producto',
               'categorias', 'crear_categoria', 'editar_categoria', 'borrar_categoria',
-              'etiquetas', 'crear_etiqueta', 'editar_etiqueta', 'borrar_etiqueta'];
+              'etiquetas', 'crear_etiqueta', 'editar_etiqueta', 'borrar_etiqueta',
+              'usuarios', 'crear_usuario', 'editar_usuario', 'borrar_usuario', 'compras'];
 
 if (isset($_GET['seccion'])) {
     $seccion = $_GET['seccion'];
@@ -43,9 +43,27 @@ $vista = filtroVistas($seccion, $secciones, '404');
     <?php require_once("includes/header.php"); ?>
 
     <main id="main-admin" class="d-flex flex-column">
+        <?= Alerta::get_alertas(); ?>
         <?php require_once("views/" . $vista . ".php"); ?>
     </main>
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+            var mensajes = document.querySelectorAll('.mensaje-automatico');
+
+            mensajes.forEach(function(mensaje) {
+
+                setTimeout(function() {
+                    var alerta = bootstrap.Alert.getOrCreateInstance(mensaje);
+                    alerta.close();
+                }, 2000);
+
+            });
+
+        });
+    </script>
 </body>
 </html>

@@ -1,5 +1,6 @@
 <?php
-$etiquetasProducto = Etiqueta::listarPorProducto($producto->getId());
+if ($producto != null) {
+    $etiquetasProducto = Etiqueta::listarPorProducto($producto->getId());
 ?>
 <article class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
     <div class="card h-100 producto flex-row flex-md-column">
@@ -19,3 +20,4 @@ $etiquetasProducto = Etiqueta::listarPorProducto($producto->getId());
         </div>
     </div>
 </article>
+<?php } ?>

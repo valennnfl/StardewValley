@@ -1,6 +1,6 @@
 <section id="contacto" class="container py-5">
     <div class="d-flex align-items-center gap-3">
-        <img src="img/joja.jpg" alt="joja">
+        <img src="img/joja.webp" alt="Joja Co. Member Of The Year">
         <h1>Contacto</h1>
     </div>
     <p>¿Tenés una <strong>consulta</strong> para nosotros? <em>Escribinos</em>.</p>

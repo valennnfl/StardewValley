@@ -28,7 +28,6 @@ if (isset($_GET['id']) && is_numeric($_GET['id'])) {
                 <li><strong>Categoría:</strong> <?= ucfirst($producto->getCategoria()) ?></li>
                 <li><strong>Ingreso al almacén:</strong> <?= formatearFecha($producto->getFechaIngreso()) ?></li>
 
-                <li><strong>Categoría:</strong> <?php echo ucfirst($producto->getCategoria()); ?></li>
                 <li><strong>Etiquetas:</strong>
                     <?php foreach ($etiquetas as $etiqueta) { ?>
                         <span class="badge bg-secondary"><?php echo $etiqueta->getNombre(); ?></span>
@@ -36,6 +35,12 @@ if (isset($_GET['id']) && is_numeric($_GET['id'])) {
                 </li>
                 
             </ul>
+            <form action="actions/add_item_acc.php" method="post" class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                <input type="hidden" name="id" value="<?= $producto->getId() ?>">
+                <label for="cantidad" class="form-label mb-0"><strong>Cantidad:</strong></label>
+                <input type="number" class="form-control w-auto" id="cantidad" name="cantidad" value="1" min="1" max="99" required>
+                <button type="submit" class="btn btn-detalle">Agregar al carrito</button>
+            </form>
             <a href="javascript:history.back()" class="btn btn-outline-secondary">Volver</a>
         </div>
     </div>

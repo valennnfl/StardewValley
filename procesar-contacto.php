@@ -1,4 +1,7 @@
-<?php include 'includes/header.php'; ?>
+<?php
+require_once 'includes/init.php';
+include 'includes/header.php';
+?>
 
 <?php
 $nombre = '';

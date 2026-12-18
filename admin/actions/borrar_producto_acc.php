@@ -1,7 +1,6 @@
 <?php
-require_once("../../clases/conexion.php");
-require_once("../../clases/producto.php");
-require_once("../../clases/imagen.php");
+require_once("../../includes/init.php");
+Autenticacion::verify(true, '../../');
 
 try {
     if (isset($_GET['id']) && is_numeric($_GET['id'])) {
@@ -13,7 +12,7 @@ try {
         }
     }
 } catch (Exception $e) {
-    die("No se pudo borrar el producto.");
+    Alerta::add_alerta('danger', 'No se pudo borrar el producto. Es posible que ya figure en alguna compra.');
 }
 
 header("Location: ../index.php?seccion=productos");
